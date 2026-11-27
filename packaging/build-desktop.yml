@@ -1,0 +1,39 @@
+# Copy to the repository's .github/workflows/ directory when the project has a GitHub repository.
+# No upload or GitHub action is performed by the local application.
+name: Build Grant Scout desktop
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    strategy:
+      matrix:
+        os: [macos-14, windows-2022]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Locate application
+        shell: python
+        run: |
+          from pathlib import Path
+          import os
+          projects = [p.parent for p in Path('.').rglob('desktop_entry.py') if (p.parent / 'build_desktop.py').exists()]
+          if len(projects) != 1:
+              raise SystemExit('Expected one Grant Scout project')
+          with open(os.environ['GITHUB_ENV'], 'a') as out:
+              out.write('GRANT_SCOUT_PROJECT=' + str(projects[0].resolve()) + '\n')
+      - name: Install
+        working-directory: ${{ env.GRANT_SCOUT_PROJECT }}
+        run: python -m pip install ".[test,build]"
+      - name: Test Python services
+        working-directory: ${{ env.GRANT_SCOUT_PROJECT }}
+        run: python -m pytest tests/test_app.py -q
+      - name: Build native application
+        working-directory: ${{ env.GRANT_SCOUT_PROJECT }}
+        run: python build_desktop.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Grant-Scout-${{ matrix.os }}
+          path: ${{ env.GRANT_SCOUT_PROJECT }}/dist/

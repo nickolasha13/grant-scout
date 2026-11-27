@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# Local settings and data
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.log
+/data/
+
+# Generated builds and evaluations
+/build/
+/dist/
+/artifacts/
+*.spec
+/evaluation/*
+!/evaluation/README.md
+!/evaluation/gold.json
+
+.DS_Store
+Thumbs.db

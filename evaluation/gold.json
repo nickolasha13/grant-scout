@@ -1,0 +1,366 @@
+{
+  "version": 1,
+  "as_of": "2026-10-29",
+  "description": "24 вручну розмічені можливості за збереженими офіційними HTML-сторінками. Новинна сторінка розмічена частково; новинна дата не є дедлайном. Це контроль на фіксовану дату, не поточний каталог грантів.",
+  "documents": [
+    {
+      "url": "https://nlnet.nl/restack",
+      "source": "NLnet · Restack",
+      "text": "Restack\nBuilding a healthy open internet stack\nMore about: Guide for Applicants | Who is behind this? | Eligibility | FAQ\nThe first call of Restack opened up on September 3rd 2026, with a deadline of November 3rd 2026 12:00 CET (noon). Check out the guide for applicants, the eligibility clauses, and the frequently asked questions.\nIt is clear that the commons model works, and continues to gain ground. Free and open source software and hardware, open standards, open data, open science, and open core internet infrastructure are democratising innovation and learning, and are together driving society and industry forward at an unprecedented pace. But it is also obvious that a limited set of actors has hijacked mainstream technology, and their domination is no longer serving users. The answer to this failing market lies in collective action and public investment.\nThis is where Restack comes into play. The goal of this fund is to help deliver, mature and scale operational internet commons across the technology stack to form connected collaborative computing networks: from libre chips to middleware without a vendor lock-in, from productivity tools to 'local-first' infrastructure — and of course including the end user applications needed to consume those networked services. We restack because there is no other viable way. If we want to reclaim digital autonomy and self-sustainability, and yield the full benefits from technology as a society, we need to have an entire stack that is open from the ground up — period.\nOnly through enough critical mass of shared building blocks and collective pooling of resources and capabilities will our governments, businesses and civil society be able to count on digital security and long term operational availability — and steer towards more fair, innovative economies and societies. And there is no time to waste.\nOur common moniker 'Open Internet Stack' may sound like others will solve everything for us. Reality is more harsh: we'll need to deliver the future we want ourselves. That is why we chose the verb Restack for this programme: no digital sovereignty without putting in the actual work. Restack is a collective opportunity and a call to action to secure our own infrastructure, to pave the way for permission-free innovation and in the end to reestablish a stable public sphere.\nBetween now and 2030 we will award 7 million euro in small to medium-size R&D grants towards technology building blocks and other practical contributions to the establishment of a competitive and robust open internet stack.\nFor that, we need your contributions. We are seeking project proposals between 5.000 and 50.000 € — with the possibility to scale them up signficantly if there is proven potential. Next to financial support, we provide all kinds of practical help too — ranging from accessibility scans and security audits to reproducible packaging, and from support with copyright compliance and governance to standardisation.\nToday's technology is burdened with 'dark stack' components only available as volatile proprietary services, as well as with many cascading dependencies and hidden liabilities. There is also plenty of technical debt and things that were left intentionally broken. That needs to change. With Restack we build from the ground up, and accepting only the sky as the limit. What networked technology can you contribute? We are open to new ideas and innovative technologies on every layer, but also want to nurture and scale existing technologies that are still future-proof — we are interested in practical, real-world impact.\nProject results shall always become available under a recognised free or open source license. Proposals need to fit within the goal of an Open Internet Stack, and should make a concrete contribution to bring that goal closer.\nWe welcome solutions on all layers of the technology stack.\nIn scope are innovations and enhancements to core internet infrastructure, alternatives to closed online technologies serving a large userbase, and devices used to run and consume these in a secure and privacy-friendly manner. This also includes full stack security, software supply chain management, reproducibility and trust enhancing technologies.\nWe are interested in improving and decoupling infrastructure layers, service management and deployment innovation as well as actual services and their client-side counterparts.\nWe stimulate the creation and use of norms and standards, as these enable interoperability and redundancy in implementation, and reduce the risk of future compromise and failure.\nAI-related projects are not within scope — unless they are already widely used throughout society (> 1 million active human users) and directly relevant to the stack.\nThe focus of Restack is on securing the core infrastructure and foundational technologies on which global society critically depends.\nWhile there is a lot of interesting research and development going into artificial intelligence and its (potential) applications, the development, application and/or integration of artificial intelligence is complementary/orthogonal effort to the work supported within Restack.\nHave a look at the projects from prior programmes such as NGI Zero Commons Fund, NGI0 Core or Fediversity) to see the kind of efforts we mean, but don't be afraid to send something completely different if you think you can contribute to the topic — it really is an open call.\nThe first call of Restack opened up on September 3rd 2026, with a deadline of November 3rd 2026 12:00 CET (noon). Before applying, check out the guide for applicants, the eligibility clauses, and the frequently asked questions.\nOpen Internet Stack\nOpen Internet Stack is an initiative by the European Commission to work towards an resilient operational stack of strategic technology commons worthy of trust — a stable and defendable foundation to foster healthy and strong democracies and economies, delivering the European vision of next generation digital infrastructures. It aims to deliver an ecosystem of deployable, scalable, and secure technologies that allow for permissionless innovation, contribute to quality of life and deliver strategic autonomy. Next to Restack, additional programmes within Open Internet Stack include CodeSupply.\nOpen Internet Stack builds on the Next Generation Internet initiative, a multi-annual series of research and innovation programmes and associated support programmes to re-imagine and re-engineer the internet for the third millennium and beyond to shape a value-centric, human and inclusive society for all. Through the NGI Zero grantmaking programmes and scale-ups like NGI Fediversity, NGI TALER, the Next Generation Internet initiative established a large set of trustworthy building blocks ready to be turned into reliable infrastructure, products and services.\nThe goal of Open Internet Stack is to provide practical tools that public administrations, SMEs, and individual users can adopt and adapt to their specific needs — delivering digital autonomy and strengthening competitiveness.\nAcknowledgements\nRestack is made possible with financial support from the European Commission's DG Communications Networks, Content and Technology through Horizon Europe grant agreement No. 101299072.",
+      "links": [
+        "https://nlnet.nl/news/2026/20260903-call.html",
+        "https://nlnet.nl/restack",
+        "https://nlnet.nl/funding.html"
+      ],
+      "fetched_at": "2026-10-29T01:52:34.954862+00:00",
+      "id": "351cd913e774786ba4d45ffccec40e41",
+      "exhaustive": true
+    },
+    {
+      "url": "https://nlnet.nl/codesupply",
+      "source": "NLnet · CodeSupply",
+      "text": "CodeSupply\nStrengthen software supply chain security with packaging metadata\nMore about: Guide for Applicants | Who is behind this? | Eligibility | FAQ\nThe first call of CodeSupply opened up on September 3rd 2026, with a deadline of November 3rd 2026 12:00 CET (noon). Check out the guide for applicants, the eligibility clauses, and the frequently asked questions.\nOpen data about software packages is critical for the automation and scale necessary to resolve software supply chain management and address security and regulatory and open source compliance challenges. CodeSupply aggregates and curates comprehensive software metadata, including origin and licensing information, security vulnerabilities, and quality metrics from distributed, authoritative data sources across programming ecosystems and software types. This metadata is assembled in reference data sets, federated in a unified data catalog for digital sovereignty and independence, and distributed as open data, freely available to all, using an open source data license.\nThe CodeSupply project pursues three interconnected objectives that directly address data challenges in cybersecurity, software supply chain management, and regulatory and open source license compliance:\n- Publish current, correct, and comprehensive software metadata\n- Establish a scalable and sustainable mechanism to provide democratic access to data sets\n- Create a foundational framework for future iterations, enhancements, and new data sets\nPart of the budget of CodeSupply (400 000 € to be precise) is reserved for open calls to fund auxiliary free and open source efforts that are aligned with the topics and approach of the programme. These small to medium-size R&D grants are aimed at achieving practical contributions to the goals of CodeSupply. We invite your contributions to help reshape the state of play of software supply chain security, and thus contribute to creating an open, trustworthy and reliable open internet stack.\nWe are seeking project proposals between 5.000 and 50.000 €. We are open to new ideas and disruptive technologies on every layer, but also want to nurture and scale existing technologies that are still future-proof — we are interested in practical, real-world impact. We support independent researchers and developers and organisations work that contribute free and open source technology for a reliable software supply chain to expand the impact of the core objectives of CodeSupply, and contribute to the basis for a more open, trustworthy, and safer open internet stack.\nOf course you can contribute exciting new capabilities to the software being developed elsewhere within CodeSupply, build auxiliary tools or work on user experience, but you could also be developing integrations into FOSS applications and open standards, or work on improvements of key infrastructure components for the underlying stack. Together with other initiatives within Open Internet Stack, we move forward to democratise technology and make it more resilient and secure. For that, we need your contributions.\nProject results shall always become available under a recognised free or open source license. Proposals need to fit within the goals of CodeSupply and the Open Internet Stack, and should make a concrete contribution to bring that goal closer. We stimulate the creation and use of norms and standards, as these enable interoperability and redundancy in implementation, and reduce the risk of future compromise and failure. Don't be afraid to send something out of the box if you think you can contribute to the topic — it really is an open call.\nThe first call of CodeSupply opened up on September 3rd 2026, with a deadline of November 3rd 2026 12:00 CET (noon). Check out the guide for applicants, the eligibility clauses, and the frequently asked questions.\nOpen Internet Stack\nCodeSupply is part of Open Internet Stack, a nascent initiative by the European Commission to work towards an resilient operational stack of strategic technology commons worthy of trust. This initiative is trying to establish a stable and defendable foundation capable of fostering healthy and strong democracies and economies, and delivering the European vision of next generation digital infrastructures. It wants to deliver an ecosystem of deployable, scalable, and secure technologies that allow for permissionless innovation, contribute to quality of life and deliver strategic autonomy.\nOpen Internet Stack builds on the Next Generation Internet initiative, a multi-annual series of research and innovation programmes and associated support programmes to re-imagine and re-engineer the internet for the third millennium and beyond to shape a value-centric, human and inclusive society for all.\nThrough the NGI Zero grantmaking programmes and scale-ups like NGI Fediversity, NGI TALER, the Next Generation Internet initiative established a large set of trustworthy building blocks ready to be turned into reliable infrastructure, products and services.\nThe goal of Open Internet Stack is to provide practical tools that public administrations, SMEs, and individual users can adopt and adapt to their specific needs — delivering digital autonomy and stengthening competitiveness. Current programmes also include Restack, several more programmes are expected to start end of 2026.\nAcknowledgements\nCodeSupply is made possible with financial support from the European Commission's DG Communications Networks, Content and Technology through Horizon Europe grant agreement No. 101298846.",
+      "links": [
+        "https://nlnet.nl/news/2026/20260903-call.html",
+        "https://nlnet.nl/codesupply",
+        "https://nlnet.nl/funding.html"
+      ],
+      "fetched_at": "2026-10-29T01:52:34.945078+00:00",
+      "id": "6a8cc3c8debbeb224a41616e71aebbc9",
+      "exhaustive": true
+    },
+    {
+      "url": "https://usf.com.ua/programs/startup-edge",
+      "source": "УФС · Startup EDGE",
+      "text": "що пропонує наш фонд?\nStartup EDGE: нова грантова програма, що відкриває можливості для українських стартапів у сферах Deep Tech, Green Tech та EdTech.\nОтримати сповіщення про наступний open call\nГрантова програма Startup EDGE реалізується Українським фондом стартапів за підтримки проєкту EU4Innovation East, що фінансується Європейським Союзом, співфінансується урядом Франції та реалізується Expertise France.\nМісія Startup EDGE полягає в розширенні можливостей інноваційних стартапів на ранніх стадіях та зміцненні позиції України як глобально конкурентоспроможної стартап-екосистеми.\nКомплаєнс\nОцінка\nПітчинг\nЗатвердження\nУгода\n01\nВнутрішній комплаєнс (перевірка відповідності правилам програми)\n02\nЕкспертна оцінка\n03\nПітчинг та оцінка експертною комісією\n04\nЗатвердження Наглядовою радою Фонду\n05\nПідписання грантової угоди\nФокус програми\n01\nStartup EDGE зосереджується на трьох стратегічних секторах:\nDeep Tech: штучний інтелект і машинне навчання, біотехнології та науки про життя, MedTech, робототехніка, передові матеріали та виробництво, квантові обчислення, IoT, кібербезпека, SpaceTech, електроніка, фотоніка, 5G, Web 3.0 та інші проривні технології.\nGreen Tech: відновлювана енергетика, чисті технології та рішення, що зберігають ресурси і зменшують вплив на довкілля.\nEdTech: цифрові навчальні продукти та технології, що трансформують освіту і розширюють доступ до знань.\n02\nФінансова підтримка\nPre-seed гранти — до 20 000 євро\nSeed гранти — до 40 000 євро\nпроцес подачі заявки\nГотуйтеся — незабаром відкриття прийому заявок\nБудьте серед перших, хто отримає сповіщення про відкриття прийому та можливість подати заявку — залиште свій e-mail\nОтримати сповіщення про наступний open call\n×\nStartup EDGE\nПриєднайтеся до списку попередньої реєстрації\nІм’я\nEmail\nПодати заявку на ранній доступ",
+      "links": [
+        "https://usf.com.ua/programs/startup-edge"
+      ],
+      "fetched_at": "2026-10-29T01:52:35.469618+00:00",
+      "id": "3278cb9e2b823fa2806d2ef58ed3d1c4",
+      "exhaustive": true
+    },
+    {
+      "url": "https://usf.com.ua/news",
+      "source": "УФС · Новини",
+      "text": "Новини\n26.10.2026\nКлючові запуски УФС за останній квартал: ділимося результатами\n06.10.2026\nРезультати проєкту Microsoft for Startups від УФС та Microsoft: $23+ млн за 9 місяців\n01.10.2026\nУкраїна – лідер Європи у розвитку веброзробки за версією StartupBlink\n01.10.2026\n«Guide to Grants»: гайд можливостей європейського фінансування для українських стартапів\n28.09.2026\nНабір на міжнародну програму «Цифрова акселерація для жінок-підприємиць»\n23.09.2026\nГрантова програма \"Інноваційне протезування\": гранти до 8 мільйонів гривень для розробників протезів\n08.09.2026\nСтартує студентський інженерний челендж «Альтернативні роботи» від УФС та Brave1\n07.09.2026\nЯк отримати до $100 000 у Cloudflare Credits для українського стартапу: покрокова інструкція\n19.08.2026\nTechCrunch Disrupt 2026: відкрито набір до української стартап-делегації у Сан-Франциско\n18.08.2026\nДо $100 тисяч нових хмарних кредитів для стартапів: УФС став партнером Cloudflare\n10.08.2026\nStudent Startup Fund повертається\n05.08.2026\n18 місяців роботи ЄЦІХ WIN2EDIH: результати\n22.07.2026\nАнонсуємо фінальний Демо День у межах програми Lab2Market AgroTech: MVP2Pilot\n03.07.2026\nДля стартапів доступні хмарні кредити Microsoft Azure Credits на суму до $200 000\n29.06.2026\nАнонсуємо нову українсько-японську програму Japan-Ukraine Tech Co-Creation Project\n26.06.2026\nСтартує набір на AI Camp 2026 у Грузії для українських студентів та молодих інноваторів\n03.06.2026\nПрезентовано каталог Національної мережі стартап-шкіл – інкубаторів – акселераторів\n13.05.2026\nПереможці першої когорти грантової програми Startup EDGE\n13.05.2026\nПовідомлення щодо результатів Pitch Days – Startup EDGE, когорта 1\n30.04.2026\nДемо День Glovo Startup Lab 4.0\n06.04.2026\nLatitude59 Pitch Competition 2026\n01.04.2026\nGlovo Startup Lab 4.0\n17.12.2025\nНезламні інновації: українські стартапи, що борються сьогодні\n04.12.2025\nIDF Awards 2025 – головна премія року української інноваційної екосистеми\n28.11.2025\nГрантова програма для розробників протипожежних дронів\n19.09.2025\nУкраїнський фонд стартапів шукає експертів\n09.09.2025\nЗавершилася грантова програма від УФС за підтримки UMAEF\n05.09.2025\nФінал Glovo Startup Lab 3.0\n03.09.2025\nПерший сезон програми UME UP | Startup Experience ’24\n26.08.2025\nГрантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони Brave 1 №9\n26.08.2025\nГрантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони Brave 1 №8\n26.08.2025\nГрантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони Brave 1 №7\n26.08.2025\nГрантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони Brave 1 №6\n19.08.2025\nРезультати фінальних пітч-днів у межах грантової програми УФС за підтримки UMAEF\n12.08.2025\nГрантова програма від Європейської Комісії на €20 млн\n24.07.2025\nGlovo Startup Lab 3.0\n24.07.2025\nПрограма з кібербезпеки для українських стартапів\n03.06.2025\nФонд розвитку інновацій, куди входить Brave1 та USF, зазнає трансформації\n28.05.2025\nВ Україні стартує акселераційна програма Science & Business Acceleration для наукоємних стартапів\n16.04.2025\nThe Next Web Conference 2025\n26.02.2025\nУкраїна приєднується до глобальної освітньої ініціативи «100 Million Learners»\n18.02.2025\nВстигніть подати заявку на участь у програмі Uklon Innovative Boost\n09.02.2025\nОголошуємо грантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони “Brave 1” №5\n05.02.2025\nBeFounder Ukraine Edition\n28.01.2025\nUklon Innovative Boost\n23.12.2024\nОголошуємо про продовження строку подання заявок для участі в грантовому конкурсі для забезпечення розвитку інновацій та технологій для потреб оборони “Brave 1” №4\n23.12.2024\nОголошуємо про продовження строку подання заявок для участі в грантовому конкурсі для забезпечення розвитку інновацій та технологій для потреб оборони “Brave 1” №3\n23.12.2024\nОголошуємо про продовження строку подання заявок для участі в грантовому конкурсі для забезпечення розвитку інновацій та технологій для потреб оборони “Brave 1” №2\n10.12.2024\nОголошуємо грантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони “Brave 1” №3\n10.12.2024\nОголошуємо грантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони “Brave 1” №2\n08.12.2024\nОголошуємо грантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони “Brave 1” №4\n04.12.2024\nInnovation Development Fund Annual Meeting 2024 – головна подія року інноваційної екосистеми\n02.12.2024\nУкраїнський фонд стартапів звітує про досягнення проєкту WEnnovate щодо синергії стейкхолдерів інноваційних екосистем в енергетичному секторі\n13.11.2024\nМіжнародний бізнес-форум \"НАУКА-БІЗНЕС-ОСВІТА: стратегічне партнерство\" об'єднав експертів для розвитку мережі цифрових хабів EDIH в Україні\n08.11.2024\nPREPARATION AND SELF-PITCHING AT CONFERENCES AND EVENT CHECKLIST\n08.11.2024\nPREPARATION AND SELF-PITCHING AT CONFERENCES AND EVENTS CHECKLIST\n04.11.2024\nMHP та Український фонд стартапів оголошують про старт AGRO CHALLENGE 2.0!\n28.10.2024\n15 жовтня Український фонд стартапів взяв участь у панельній дискусії «Розвиток інноваційних екосистем для забезпечення енергетичного переходу: український контекст».\n25.10.2024\nВизначено переможців конкурсного відбору стартап-шкіл — інкубаторів — акселераторів\n17.10.2024\nРозвиток інноваційних екосистем у сфері енергетики: PolicyLab від Wennovate\n15.10.2024\n350 000 доларів на підтримку українських проєктів: результати трьох Pitch Days в рамках Грантової програми Українського фонду стартапів за підтримки Ukraine-Moldova American Enterprise Fund (Western NIS Enterprise Fund)\n14.10.2024\n750 тисяч євро на підтримку бізнесу: результати грантового конкурсу від EU4Business\n01.10.2024\nПідсумки Fozzy Group Acceleration Program: визначено фіналістів\n12.09.2024\nЄвропейський енергетичний перехід: інновації та виклики в рамках WEnnovate\n26.08.2024\n150 000 доларів на підтримку українських проєктів: результати третього Pitch day в рамках Грантової програми Українського фонду стартапів за підтримки Ukraine-Moldova American Enterprise Fund (Western NIS Enterprise Fund)\n26.08.2024\nФіналісти програми Farmak HealthTech Race\n28.06.2024\nВідбувся семінар «Планування дій для глибоких технологій та цифрових інновацій в енергетичному переході в Україні» в межах проєкту Wennovate\n24.06.2024\n35 000 євро на розвиток інновацій та стажування в офісі Glovo в Барселоні: ділимось результатами конференції PowerUp Ukraine та Glovo Startup Lab 2.0\n10.06.2024\nGlobal Startup Ecosystem Index 2024 : Україна в топ-50\n10.06.2024\nNova Tech Spring 2.0\n10.06.2024\nОголошуємо про грантовий конкурс для забезпечення розвитку інновацій та технологій для потреб оборони “Brave 1” №1\n04.06.2024\nAction Plan щодо впровадження глибоких технологій та цифрових інновацій як передумова сталому енергетичному переходу\n03.06.2024\nУ Києві відбудеться технологічна конференція PowerUp, яку організовують Glovo та Український Фонд Стартапів\n31.05.2024\n500 00 доларів США на підтримку українських проєктів: результати перших двох Pitch day в рамках Грантової програми Фонду розвитку інновацій за підтримки Western NIS Enterprise Fund\n20.05.2024\nДілимось результатами першого воркшопу в рамках 3 раундів зустрічей зі стейкхолдерами проєкту Wennovate\n22.04.2024\nFozzy Group Acceleration Program\n17.04.2024\nGlovo Startup Lab 2.0.\n04.03.2024\nEU4Business відкриває новий грантовий конкурс: до 15 тисяч євро на підтримку бізнесу\n26.02.2024\nУкраїнський фонд стартапів разом з Western NIS Enterprise Fund запускають Грантову програму для підтримки українських технологічних компаній з загальним бюджетом 2.5 мільйони доларів США\n22.02.2024\nUME UP | Startup Experience`24\n19.02.2024\nFarmak HealthTech Race\n06.02.2024\nУкраїнський фонд стартапів став партнером проєкту WEnnovate в рамках програми HORIZON EUROPE\n05.02.2024\nОгляд Global Risks Report 2024\n02.02.2024\nУкраїна вперше взяла участь у найбільшій освітній виставці Bett UK 2024\n24.01.2024\nSeeds of Bravery — запуск проєкту\n18.01.2024\nScience-to-Market Accelerator\n17.01.2024\nУкраїнський павільйон на CES 2024. Короткий огляд\n03.01.2024\n750 тисяч євро на підтримку бізнесу: результати грантового конкурсу від EU4Business\n20.12.2023\n20 мільйонів євро для української технологічної екосистеми: розпочато перший прийом заявок!\n20.12.2023\nNova Tech Spring 2024\n18.12.2023\nEIC Tech Report 2023: Інновації у сфері глибоких технологій\n26.09.2023\nМайбутнє української технологічної екосистеми\n07.08.2023\nПерша мета-конференція про FOOD та інновації в Україні: СТАРТ У FOODTECH\n28.07.2023\nEU4Business: Програма EU4Business надасть підприємцям 30 грантів до 25 000 євро кожен\n11.07.2023\n4 роки діяльності Фонду: ключові результати\n03.07.2023\nРозпочинаємо програму EIC Ecosystem Partnerships and Co-Investment Support!\n17.05.2023\nОрганізатори Glovo Ukraine Startup Lab обрали 3 стартапи, які отримають 35 тисяч євро\n12.05.2023\nSeeds of Bravery: Європейська Інноваційна Рада надасть 20 млн євро на розвиток інновацій в Україні\n21.04.2023\nКоммунітех, Український фонд стартапів та Центр інновацій Онтаріо підписали Меморандум про взаєморозуміння у Всесвітній день інновацій\n20.04.2023\nЯк працюють і чим дивують українські проєкти dual-use\nПоказати більше",
+      "links": [
+        "https://usf.com.ua/peremozhci-pershoyi-kogorti-grantovoyi-programi-startup-edge",
+        "https://usf.com.ua/grant-brave1-9",
+        "https://usf.com.ua/grant-brave1-8"
+      ],
+      "fetched_at": "2026-10-29T01:52:36.712079+00:00",
+      "id": "80ee7caa839c66df55297f1497ad6466",
+      "exhaustive": false
+    },
+    {
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "source": "НФДУ · Конкурси",
+      "text": "2026.08 Конкурс «Прикладна наука для стійкості та відновлення України»\nПрийом заявок завершено\n11.05.2026, 23:59\nОцінювання проєктів\nДо 15.12.2026 (орієнтовно)\nВизначення переможців\nДо 15.12.2026 (орієнтовно)\nСтатус конкурсу\nКонкурс оголошено\n2026.07 Конкурс «Індивідуальні наукові проєкти 2027-2028»\nПрийом заявок завершено\n01.05.2026, 23:59\nОцінювання проєктів\nДо 15.12.2026 (орієнтовно)\nВизначення переможців\nДо 15.12.2026 (орієнтовно)\nСтатус конкурсу\nКонкурс оголошено\n2026.06 Конкурс «Передова фундаментальна наука в Україні 2027-2029»\nПрийом заявок завершено\n24.04.2026, 23:59\nОцінювання проєктів\nДо 15.12.2026 (орієнтовно)\nВизначення переможців\nДо 15.12.2026 (орієнтовно)\nСтатус конкурсу\nКонкурс оголошено\n2026.03-05 Конкурс на одержання грантів Президента України для молодих вчених\nПрийом заявок завершено\n01.03.2026, 23:59\nОцінювання проєктів\nдо 15.07.2026 (орієнтовно)\nВизначення переможців\nдо 15.07.2026 (орієнтовно)\nСтатус конкурсу\nКонкурс триває\n2026.02 Конкурс для одержання щорічних грантів Президента України докторам наук до 45 років (включно) для проведення ними наукових досліджень і розробок\nПрийом заявок завершено\n20.02.2026, 23:59\nОцінювання проєктів\nдо 15.07.2026 (орієнтовно)\nВизначення переможців\nдо 15.07.2026 (орієнтовно)\nСтатус конкурсу\nКонкурс триває\n2026.01 Конкурс на присудження Премії Верховної Ради України імені Ігоря Юхновського\nПрийом заявок завершено\n01.03.2026, 23:59\nОцінювання проєктів\nДо 15.08.2026 року (орієнтовно)\nВизначення переможців\nДо 15.08.2026 року (орієнтовно)\nСтатус конкурсу\nКонкурс триває\n2025.01 Щорічний конкурс на присудження Премії Верховної Ради України молодим ученим\nПрийом заявок завершено\n01.03.2025, 23:59\nОцінювання проєктів завершено\n20.06.2025\nРезультати\nПЕРЕГЛЯНУТИ\nСтатус конкурсу\nКонкурс завершено\n2025.02-05 Конкурс наукових робіт на одержання грантів Президента України молодим вченим та докторам наук\nПрийом заявок завершено\n28.02.2025, 23:59\nОцінювання проєктів завершено\n15.07.2025\nРезультати\nПЕРЕГЛЯНУТИ\nСтатус конкурсу\nКонкурс завершено\n2025.06 Наука для зміцнення обороноздатності і національної безпеки України\nПрийом заявок завершено\n15.04.2025, 23:59\nОцінювання проєктів завершено\n19.06.2025\nРезультати\nПЕРЕГЛЯНУТИ\nСтатус конкурсу\nКонкурс завершено\n2025.07 Передова наука в Україні 2026-2028\nПрийом заявок завершено\n28.05.2025, 23:59\nОцінювання проєктів\n28.12.2025",
+      "links": [
+        "https://nrfu.org.ua/contests-posts/2026-03-05-konkurs-na-oderzhannya-grantiv-prezydenta-ukrayiny-dlya-molodyh-vchenyh",
+        "https://nrfu.org.ua/contests-posts/2026-02-konkurs-dlya-oderzhannya-shhorichnyh-grantiv-prezydenta-ukrayiny-doktoram-nauk-do-45-rokiv-vklyuchno-dlya-provedennya-nymy-naukovyh-doslidzhen-i-rozrobok",
+        "https://nrfu.org.ua/uncategorized/2025-02-konkurs-naukovyh-robit-na-oderzhannya-grantiv-prezydenta-ukrayiny-molodym-vchenym-ta-doktoram-nauk"
+      ],
+      "fetched_at": "2026-10-29T01:52:36.150905+00:00",
+      "id": "4df059e41156d2c70dbaea49a18d1756",
+      "exhaustive": true
+    },
+    {
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities_en",
+      "source": "EIC · Funding opportunities",
+      "text": "EIC Pathfinder\nResearch & Innovation grants for breakthrough research from laboratory to prototype\nExplore\nEIC Transition\nMarket-readiness grants for preparing to enter the market\nExplore\nEIC Advanced Innovation Challenges\nHigh-risk, demand-driven deep tech innovation with transformative potential\nExplore\nEIC Pre-Accelerator\nDevelop the technology, business and investment readiness in widening countries\nExplore\nEIC Accelerator\nScale-Up Grants & Investments for scaling up business\nExplore\nSTEP Scale Up\nMajor investments to help companies become global leaders\nExplore\nEIC STEP Scale Up Defence\nEIC Strategic Technologies for Europe Platform (STEP) Scale Up DEFENCE call\nExplore\nOpen EIC calls supporting breakthrough innovation\nCall status: Open\nEIC Accelerator 2026\nFunding for commercialisation and scale-up.\nDeadline dates:\n7.01.2026 | 4.03.2026 | 6.05.2026 | 8.07.2026 | 2.09.2026 | 4.11.2026\nCall status: Open\nEIC STEP Scale Up\nEquity investments to catalyse larger investments rounds of €50 million or above to companies with pre-commitments from investors.\nDeadline dates:\n11.02.2026 | 6.05.2026 | 9.09.2026 | 25.11.2026\nResources\nEIC Work Programme\nOnline info day recording\nFrequently Asked Questions",
+      "links": [
+        "https://eic.ec.europa.eu/eic-funding-opportunities/calls-proposals/eic-accelerator-2026_en",
+        "https://eic.ec.europa.eu/eic-funding-opportunities/calls-proposals/eic-step-scale_en",
+        "https://eic.ec.europa.eu/eic-funding-opportunities/eic-pathfinder_en"
+      ],
+      "fetched_at": "2026-10-29T01:52:36.865806+00:00",
+      "id": "cc2a55abda4f60608884267cfaaac01d",
+      "exhaustive": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-01",
+      "url": "https://nlnet.nl/restack",
+      "title": "Restack",
+      "aliases": [
+        "OIS Restack"
+      ],
+      "expected": {
+        "deadline_date": "2026-11-03",
+        "status": "open",
+        "funding_type": "grant",
+        "ukraine_eligibility": "unknown"
+      }
+    },
+    {
+      "id": "case-02",
+      "url": "https://nlnet.nl/codesupply",
+      "title": "CodeSupply",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2026-11-03",
+        "status": "open",
+        "funding_type": "grant",
+        "ukraine_eligibility": "unknown"
+      }
+    },
+    {
+      "id": "case-03",
+      "url": "https://usf.com.ua/programs/startup-edge",
+      "title": "Startup EDGE",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "upcoming",
+        "funding_type": "grant"
+      }
+    },
+    {
+      "id": "case-04",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Прикладна наука для стійкості та відновлення України",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2026-05-11",
+        "status": "closed",
+        "funding_type": "grant",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-05",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Індивідуальні наукові проєкти 2027-2028",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2026-05-01",
+        "status": "closed",
+        "funding_type": "grant",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-06",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Передова фундаментальна наука в Україні 2027-2029",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2026-04-24",
+        "status": "closed",
+        "funding_type": "grant",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-07",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Конкурс на одержання грантів Президента України для молодих вчених",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2026-03-01",
+        "status": "closed",
+        "funding_type": "grant",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-08",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Конкурс для одержання щорічних грантів Президента України докторам наук до 45 років",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2026-02-20",
+        "status": "closed",
+        "funding_type": "grant",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-09",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Конкурс на присудження Премії Верховної Ради України імені Ігоря Юхновського",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2026-03-01",
+        "status": "closed",
+        "funding_type": "prize",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-10",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Щорічний конкурс на присудження Премії Верховної Ради України молодим ученим",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2025-03-01",
+        "status": "closed",
+        "funding_type": "prize",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-11",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Конкурс наукових робіт на одержання грантів Президента України молодим вченим та докторам наук",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2025-02-28",
+        "status": "closed",
+        "funding_type": "grant",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-12",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Наука для зміцнення обороноздатності і національної безпеки України",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2025-04-15",
+        "status": "closed",
+        "funding_type": "grant",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-13",
+      "url": "https://nrfu.org.ua/category/contests-posts",
+      "title": "Передова наука в Україні 2026-2028",
+      "aliases": [],
+      "expected": {
+        "deadline_date": "2025-05-28",
+        "status": "closed",
+        "funding_type": "grant",
+        "deadline_timezone": null
+      }
+    },
+    {
+      "id": "case-14",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities_en",
+      "title": "EIC Accelerator",
+      "aliases": [
+        "EIC Accelerator 2026"
+      ],
+      "expected": {
+        "deadline_date": "2026-11-04",
+        "status": "open"
+      }
+    },
+    {
+      "id": "case-15",
+      "url": "https://eic.ec.europa.eu/eic-funding-opportunities_en",
+      "title": "EIC STEP Scale Up",
+      "aliases": [
+        "STEP Scale Up"
+      ],
+      "expected": {
+        "deadline_date": "2026-11-25",
+        "status": "open",
+        "funding_type": "investment"
+      }
+    },
+    {
+      "id": "case-16",
+      "url": "https://usf.com.ua/news",
+      "title": "Інноваційне протезування",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "grant"
+      }
+    },
+    {
+      "id": "case-17",
+      "url": "https://usf.com.ua/news",
+      "title": "Альтернативні роботи",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "unknown"
+      }
+    },
+    {
+      "id": "case-18",
+      "url": "https://usf.com.ua/news",
+      "title": "Cloudflare Credits",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "credits"
+      }
+    },
+    {
+      "id": "case-19",
+      "url": "https://usf.com.ua/news",
+      "title": "Microsoft Azure Credits",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "credits"
+      }
+    },
+    {
+      "id": "case-20",
+      "url": "https://usf.com.ua/news",
+      "title": "AI Camp 2026",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "training"
+      }
+    },
+    {
+      "id": "case-21",
+      "url": "https://usf.com.ua/news",
+      "title": "Student Startup Fund",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "unknown"
+      }
+    },
+    {
+      "id": "case-22",
+      "url": "https://usf.com.ua/news",
+      "title": "Glovo Startup Lab 4.0",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "unknown"
+      }
+    },
+    {
+      "id": "case-23",
+      "url": "https://usf.com.ua/news",
+      "title": "Brave 1 №9",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "grant"
+      }
+    },
+    {
+      "id": "case-24",
+      "url": "https://usf.com.ua/news",
+      "title": "IDF Awards 2025",
+      "aliases": [],
+      "expected": {
+        "deadline_date": null,
+        "status": "unknown",
+        "funding_type": "prize"
+      }
+    }
+  ]
+}
